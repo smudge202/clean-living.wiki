@@ -1,4 +1,4 @@
-## Useage
+## Usage
 A DTO is used to transfer a set of properties between other objects, normally services or larger components in a system. It helps to reduce dependencies by ensuring services are not dependent on each others models. It shouldn't transform data or have any logic.
 
 ## Example
